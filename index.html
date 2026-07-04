@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Graftbook — Support</title>
+<style>
+  :root{
+    --paper:#f4f1e9; --ink:#282620; --muted:#7b796b;
+    --green:#3b5a41; --gold:#b8912f; --hair:#dedace;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:64px 24px 96px}
+  .brand{display:flex; align-items:center; gap:14px; margin-bottom:40px}
+  .mark{width:52px;height:52px;border-radius:14px;background:var(--green);
+    display:flex;align-items:center;justify-content:center;flex:none}
+  .mark span{display:block;width:5px;height:22px;background:var(--paper);border-radius:2px;
+    box-shadow:9px 0 var(--paper),18px 0 var(--paper); margin-left:-9px}
+  h1{font-size:2rem; margin:0; letter-spacing:-.01em}
+  .tag{color:var(--muted); margin:2px 0 0}
+  h2{font-size:1.15rem; margin:40px 0 10px; letter-spacing:-.01em}
+  p{margin:0 0 14px}
+  a{color:var(--green); font-weight:600}
+  .card{background:#fdfcf8;border:1px solid var(--hair);border-radius:16px;padding:22px 24px;margin:18px 0}
+  ul{padding-left:20px; margin:0 0 14px}
+  li{margin:6px 0}
+  .foot{margin-top:56px; padding-top:22px; border-top:1px solid var(--hair); color:var(--muted); font-size:.9rem}
+  .email{font-weight:600; color:var(--green)}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark"><span></span></div>
+      <div>
+        <h1>Graftbook</h1>
+        <p class="tag">Track your shifts &amp; take-home</p>
+      </div>
+    </div>
+
+    <p>Graftbook is a simple, private way to log your work shifts, your pay,
+       your daily spending, and see what you've earned each month. Everything
+       stays on your device.</p>
+
+    <h2>Contact &amp; support</h2>
+    <div class="card">
+      <p>Questions, bugs, or feature ideas? Get in touch and I'll reply as soon
+         as I can:</p>
+      <p><a class="email" href="mailto:hammadfazal47@gmail.com">hammadfazal47@gmail.com</a></p>
+    </div>
+
+    <h2>Frequently asked</h2>
+
+    <p><strong>How do I add a shift?</strong><br>
+       Tap the green <strong>+</strong> button in the centre of the bottom bar,
+       fill in the date, company, pay, spending, and whether you've been paid,
+       then tap <em>Save shift</em>.</p>
+
+    <p><strong>How do I edit or delete a shift?</strong><br>
+       Tap any shift to edit it. To delete, swipe the shift left and tap
+       <em>Delete</em>, or open it and choose <em>Delete shift</em>.</p>
+
+    <p><strong>What do the monthly totals mean?</strong><br>
+       <em>Net take-home</em> is what you earned minus what you spent.
+       <em>Owed</em> is the total pay from shifts you've marked as unpaid.
+       The <em>By company</em> bars show how your earnings split across each place.</p>
+
+    <p><strong>Where is my data stored?</strong><br>
+       Only on your iPhone. Graftbook has no account and sends nothing to any
+       server. See the <a href="privacy.html">privacy policy</a> for details.</p>
+
+    <p><strong>Will my data sync across devices or back up?</strong><br>
+       Not currently — data lives on the device where you entered it. Deleting
+       the app removes its data.</p>
+
+    <div class="foot">
+      Graftbook · Independent app by Hammad Fazal ·
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </div>
+</body>
+</html>
